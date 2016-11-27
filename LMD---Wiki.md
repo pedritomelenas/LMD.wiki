@@ -1,7 +1,12 @@
 # Algunas notas de instalación
 
-En Linux/Mac OS, simplemente instalar los paquetes necesarios con pip
+## Linux (o mac os o windows 10 con el bash de canonical)
 
+Por ejemplo, en ubuntu o en WLS podemos proceder como sigue
+
+- **graphviz** Instalamos graphviz en el sistema `sudo apt-get install graphviz` y luego `pip install graphviz`
+
+## Windows 
 En windows se puede utilizar anaconda, y una vez abierto la línea de comandos de anaconda se pueden instalar los paquetes necesarios de la siguiente forma
 
 - **graphviz** `conda install graphviz` y luego `pip install graphviz`. Necesitaremos descargar e instalar graphviz, esto se puede hacer desde su [página oficial](http://www.graphviz.org/Download_windows.php) (por ahora), y luego hay que agregar el path para que anaconda lo encuentre
