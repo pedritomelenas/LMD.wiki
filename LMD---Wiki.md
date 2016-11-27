@@ -2,7 +2,7 @@
 
 ## Linux (o mac os o windows 10 con el bash de canonical)
 
-Por ejemplo, en ubuntu o en WLS podemos proceder como sigue
+Por ejemplo, en ubuntu o en windows 10 WSL podemos proceder como sigue
 
 - **graphviz** Instalamos graphviz en el sistema `sudo apt-get install graphviz` y luego `pip install graphviz`
 
