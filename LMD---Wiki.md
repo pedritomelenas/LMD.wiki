@@ -6,10 +6,12 @@ Para usar `pyeda` se necesita `python3`, esto hay que tenerlo encuenta en los pa
 
 Por ejemplo, en ubuntu o en windows 10 WSL podemos proceder como sigue
 
+- **sympy** `pip install sympy`
 - **graphviz** Instalamos graphviz en el sistema `sudo apt-get install graphviz` y luego `pip install graphviz`
+- **pyeda** `pip install pyeda`
 
 ## Windows 
-En windows se puede utilizar anaconda, y una vez abierto la línea de comandos de anaconda se pueden instalar los paquetes necesarios de la siguiente forma
+En windows se puede utilizar anaconda, que ya viene con `sympy` y `networkx`. Una vez abierta la línea de comandos de anaconda se pueden instalar los paquetes necesarios de la siguiente forma.
 
 - **graphviz** `conda install graphviz` y luego `pip install graphviz`. Necesitaremos descargar e instalar graphviz, esto se puede hacer desde su [página oficial](http://www.graphviz.org/Download_windows.php) (por ahora), y luego hay que agregar el path para que anaconda lo encuentre
 
