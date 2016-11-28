@@ -16,3 +16,5 @@ En windows se puede utilizar anaconda, y una vez abierto la línea de comandos d
 - **pyeda** instalamos  [Visual Studio 2012 Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=30679) y luego el wheel [Christophe Gohlke’s](http://www.lfd.uci.edu/~gohlke/pythonlibs/) de pyeda que corresponda con la versión de `python` instalada
 
 - **pydot** hacemos `pip install pydot` (podemos también instalar pydotplus)
+
+- **planarity** (extra) para instalar este paquete necesitamos las [Microsoft Visual C++ Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools), y después podemos hacer `pip install planarity`
