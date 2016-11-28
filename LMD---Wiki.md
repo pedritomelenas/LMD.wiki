@@ -1,5 +1,7 @@
 # Algunas notas de instalación
 
+Para usar `pyeda` se necesita `python` 3, esto hay que tenerlo encuenta en los pasos que se describen a continuación
+
 ## Linux (o mac os o windows 10 con el bash de canonical)
 
 Por ejemplo, en ubuntu o en windows 10 WSL podemos proceder como sigue
